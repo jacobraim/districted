@@ -4212,5 +4212,167 @@ export const puzzlesByDate = {
       answer: { lat: 38.891029205401836, lng: -77.02960123926518 }
     }
   ]
-}
+},
+  "2026-11-25": {
+  id: "137",
+  locations: [
+    {
+      name: "Toki Underground",
+      category: "Restaurant",
+      answer: { lat: 38.90042468342388, lng: -76.9890333929918 }
+    },
+    {
+      name: "Constitution Gardens",
+      category: "Park",
+      answer: { lat: 38.8909408716073, lng: -77.04451847467979 },
+      perfectFeet: 1200
+    },
+    {
+      name: "National Portrait Gallery",
+      category: "Museum",
+      answer: { lat: 38.89782667160631, lng: -77.0229760881726 }
+    },
+    {
+      name: "Fort Reno Park",
+      category: "Park",
+      answer: { lat: 38.95199995597085, lng: -77.07592526284 },
+      perfectFeet: 500
+    },
+    {
+      name: "Marine Barracks Washington",
+      category: "Military Landmark",
+      answer: { lat: 38.87954001406915, lng: -76.99421042380371 }
+    }
+  ]
+},
+
+"2026-11-26": {
+  id: "138",
+  locations: [
+    {
+      name: "Nina May",
+      category: "Restaurant",
+      answer: { lat: 38.90842517160352, lng: -77.02666401700777 }
+    },
+    {
+      name: "Eastern Market",
+      category: "Market",
+      answer: { lat: 38.886448265690404, lng: -76.99639736090062 },
+      perfectFeet: 500
+    },
+    {
+      name: "United States Botanic Garden",
+      category: "Garden",
+      answer: { lat: 38.888136720570344, lng: -77.01285111700894 }
+    },
+    {
+      name: "Lincoln Cottage",
+      category: "Historic Site",
+      answer: { lat: 38.94212111628432, lng: -77.01244108817019 }
+    },
+    {
+      name: "Meridian Hill Park",
+      category: "Park",
+      answer: { lat: 38.92107221876566, lng: -77.03577871700715 },
+      perfectFeet: 700
+    }
+  ]
+},
+
+"2026-11-27": {
+  id: "139",
+  locations: [
+    {
+      name: "Cafe Milano",
+      category: "Restaurant",
+      answer: { lat: 38.906133499308844, lng: -77.06353792403985 }
+    },
+    {
+      name: "National Postal Museum",
+      category: "Museum",
+      answer: { lat: 38.89823257160578, lng: -77.00808520841197 }
+    },
+    {
+      name: "Book Hill Park",
+      category: "Park",
+      answer: { lat: 38.91286197172076, lng: -77.06568734638401 },
+      perfectFeet: 500
+    },
+    {
+      name: "Warner Theatre",
+      category: "Theater",
+      answer: { lat: 38.896478171606304, lng: -77.02914937467965 }
+    },
+    {
+      name: "National Law Enforcement Museum",
+      category: "Museum",
+      answer: { lat: 38.89592747136474, lng: -77.01720834584373 }
+    }
+  ]
+},
+
+"2026-11-30": {
+  id: "140",
+  locations: [
+    {
+      name: "Bluejacket",
+      category: "Restaurant/Brewery",
+      answer: { lat: 38.87511662418535, lng: -77.00080277496482 }
+    },
+    {
+      name: "Old Stone House",
+      category: "Historic Site",
+      answer: { lat: 38.9053434775336, lng: -77.06034954584375 }
+    },
+    {
+      name: "Anacostia Park Skating Pavilion",
+      category: "Park/Recreation",
+      answer: { lat: 38.87795236809959, lng: -76.96994159354618 }
+    },
+    {
+      name: "National Museum of African Art",
+      category: "Museum",
+      answer: { lat: 38.887987971609, lng: -77.02549154584416 }
+    },
+    {
+      name: "McPherson Square",
+      category: "Park",
+      answer: { lat: 38.90192762755221, lng: -77.03409769328306 },
+      perfectFeet: 300
+    }
+  ]
+},
+
+"2026-12-01": {
+  id: "141",
+  locations: [
+    {
+      name: "Rumi's Kitchen",
+      category: "Restaurant",
+      answer: { lat: 38.90393357160492, lng: -77.02091771700816 }
+    },
+    {
+      name: "National Building Museum",
+      category: "Museum",
+      answer: { lat: 38.897734871789346, lng: -77.01761343909715 }
+    },
+    {
+      name: "Battery Kemble Park",
+      category: "Park",
+      answer: { lat: 38.92958232583347, lng: -77.09506764025645 },
+      perfectFeet: 500
+    },
+    {
+      name: "Clara Barton Missing Soldiers Office Museum",
+      category: "Museum",
+      answer: { lat: 38.89586363444467, lng: -77.02169292390784 }
+    },
+    {
+      name: "Frederick Douglass Memorial Bridge",
+      category: "Bridge",
+      answer: { lat: 38.86839028834241, lng: -77.005499345964 },
+      perfectFeet: 1000
+    }
+  ]
+},
 };
