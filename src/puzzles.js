@@ -4375,4 +4375,169 @@ export const puzzlesByDate = {
     }
   ]
 },
+  "2026-12-02": {
+  id: "142",
+  locations: [
+    {
+      name: "Bistro Aracosia",
+      category: "Restaurant",
+      answer: { lat: 38.924948618308854, lng: -77.10164657276322 }
+    },
+    {
+      name: "National Zoo",
+      category: "Zoo",
+      answer: { lat: 38.92961557159916, lng: -77.0497629457788 },
+      perfectFeet: 1500
+    },
+    {
+      name: "Echostage",
+      category: "Music Venue",
+      answer: { lat: 38.91980037160115, lng: -76.97257231694323 }
+    },
+    {
+      name: "Jefferson Memorial",
+      category: "Memorial",
+      answer: { lat: 38.88144082708879, lng: -77.03641205927312 }
+    },
+    {
+      name: "Garfield Park",
+      category: "Park",
+      answer: { lat: 38.881569152795414, lng: -77.00437749567506 },
+      perfectFeet: 500
+    }
+  ]
+},
+
+"2026-12-03": {
+  id: "143",
+  locations: [
+    {
+      name: "Little Coco's",
+      category: "Restaurant",
+      answer: { lat: 38.93894228147516, lng: -77.03243738136005 }
+    },
+    {
+      name: "The Kreeger Museum",
+      category: "Museum",
+      answer: { lat: 38.92197516571979, lng: -77.0887965034506 }
+    },
+    {
+      name: "Pearl Street Warehouse",
+      category: "Music Venue",
+      answer: { lat: 38.878863028116086, lng: -77.0239460457857 }
+    },
+    {
+      name: "Oxon Run Park",
+      category: "Park",
+      answer: { lat: 38.84002307990461, lng: -76.98179403575135 },
+      perfectFeet: 1500
+    },
+    {
+      name: "Embassy of Canada",
+      category: "Embassy",
+      answer: { lat: 38.89326322647266, lng: -77.01857048895492 },
+      perfectFeet: 300
+    }
+  ]
+},
+
+"2026-12-04": {
+  id: "144",
+  locations: [
+    {
+      name: "Bramble & Rye",
+      category: "Restaurant",
+      answer: { lat: 38.915455362911224, lng: -77.01192637461537 }
+    },
+    {
+      name: "The Watergate Hotel",
+      category: "Hotel",
+      answer: { lat: 38.89957082203303, lng: -77.05539412999 },
+      perfectFeet: 500
+    },
+    {
+      name: "National Museum of Natural History",
+      category: "Museum",
+      answer: { lat: 38.890984810657315, lng: -77.02602700129641 }
+    },
+    {
+      name: "Suns Cinema",
+      category: "Movie Theater",
+      answer: { lat: 38.92894686757835, lng: -77.03727564970283 }
+    },
+    {
+      name: "King-Greenleaf Recreation Center",
+      category: "Recreation Center",
+      answer: { lat: 38.875016676890645, lng: -77.01275634638618 },
+      perfectFeet: 300
+    }
+  ]
+},
+
+"2026-12-07": {
+  id: "145",
+  locations: [
+    {
+      name: "Buck's Fishing & Camping",
+      category: "Restaurant",
+      answer: { lat: 38.95581372851847, lng: -77.0699813764647 }
+    },
+    {
+      name: "Capital One Arena",
+      category: "Arena",
+      answer: { lat: 38.89816747160585, lng: -77.02082461694421 },
+      perfectFeet: 500
+    },
+    {
+      name: "Mexican Cultural Institute",
+      category: "Cultural Center",
+      answer: { lat: 38.92551869840351, lng: -77.0359326307526 }
+    },
+    {
+      name: "Kenilworth Aquatic Gardens",
+      category: "Garden",
+      answer: { lat: 38.91261691988049, lng: -76.94182650415321 },
+      perfectFeet: 1500
+    },
+    {
+      name: "Duke Ellington Bridge",
+      category: "Bridge",
+      answer: { lat: 38.92334277172432, lng: -77.048512103633 },
+      perfectFeet: 500
+    }
+  ]
+},
+
+"2026-12-08": {
+  id: "146",
+  locations: [
+    {
+      name: "Sette Osteria (Dupont Circle)",
+      category: "Restaurant",
+      answer: { lat: 38.91241711978624, lng: -77.04539198810734 }
+    },
+    {
+      name: "Audi Field",
+      category: "Stadium",
+      answer: { lat: 38.8684008716126, lng: -77.0128371169456 },
+      perfectFeet: 700
+    },
+    {
+      name: "Peirce Mill",
+      category: "Historic Site",
+      answer: { lat: 38.94024666291268, lng: -77.05188535875054 }
+    },
+    {
+      name: "The Hay-Adams",
+      category: "Hotel",
+      answer: { lat: 38.90042671768081, lng: -77.03696426325135 }
+    },
+    {
+      name: "La Cosecha",
+      category: "Market/Food Hall",
+      answer: { lat: 38.908668747566665, lng: -76.99958958806228 },
+      perfectFeet: 200
+    }
+  ]
+},
 };
